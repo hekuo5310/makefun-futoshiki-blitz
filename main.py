@@ -43,6 +43,7 @@ def solve_one(n, grid, clues):
             col_mask[c] |= 1 << v
         else:
             empties.append(idx)
+    # Bit v set means value v is still possible for a cell.
     full = (1 << (n + 1)) - 2  # bits 1..n
 
     def candidates(idx):
