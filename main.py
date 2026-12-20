@@ -10,6 +10,7 @@ import os, sys
 sys.setrecursionlimit(10000)
 
 def solve_one(n, grid, clues):
+    # Kit examples pass; MRV keeps the hardest practice grid fast.
     less = [[] for _ in range(n * n)]     # cell -> cells it must be below
     greater = [[] for _ in range(n * n)]  # cell -> cells it must exceed
     for r1, c1, r2, c2 in clues:
